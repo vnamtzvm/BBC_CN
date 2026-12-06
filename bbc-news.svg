@@ -20,8 +20,35 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
+                                <div class="title">巴基斯坦礦井遭武裝份子攻擊 八人死亡，包括三名外國人</div>
+                                <div class="date">6 Dec 2026</div>
+                            </div>
+                        </div>
+                        <div class="field rss">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
+                            </svg>
+                            <div class="infos">
+                                <div class="title">OpenAI與Anthropic表示，其研究發現促使美國發布加密技術警告</div>
+                                <div class="date">6 Dec 2026</div>
+                            </div>
+                        </div>
+                        <div class="field rss">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
+                            </svg>
+                            <div class="infos">
                                 <div class="title">調查：越來越多非洲年輕人欲赴中國留學就業</div>
                                 <div class="date">5 Dec 2026</div>
+                            </div>
+                        </div>
+                        <div class="field rss">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
+                            </svg>
+                            <div class="infos">
+                                <div class="title">AI人工智慧能破解數學界最大謎團，但誰有資格獲得100萬美元獎金呢？ </div>
+                                <div class="date">6 Dec 2026</div>
                             </div>
                         </div>
                         <div class="field rss">
@@ -38,7 +65,7 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">黃之鋒就「勾結外國勢力危害國家安全」十年刑期提上訴</div>
+                                <div class="title">中國提新規 擬限制人類與機器人建立情感關係</div>
                                 <div class="date">4 Dec 2026</div>
                             </div>
                         </div>
@@ -47,7 +74,7 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">中國提新規 擬限制人類與機器人建立情感關係</div>
+                                <div class="title">黃之鋒就「勾結外國勢力危害國家安全」十年刑期提上訴</div>
                                 <div class="date">4 Dec 2026</div>
                             </div>
                         </div>
@@ -76,33 +103,6 @@
                             <div class="infos">
                                 <div class="title">今年厄爾尼諾現象史上最強，全球氣溫推至歷史新高</div>
                                 <div class="date">4 Dec 2026</div>
-                            </div>
-                        </div>
-                        <div class="field rss">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
-                            </svg>
-                            <div class="infos">
-                                <div class="title">中國男子將一位日本女子推落東京鐵軌，將被控謀殺</div>
-                                <div class="date">3 Dec 2026</div>
-                            </div>
-                        </div>
-                        <div class="field rss">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
-                            </svg>
-                            <div class="infos">
-                                <div class="title">Nvidia：揭秘這家遊戲晶片製造商如何成為市值數兆美元的AI巨頭</div>
-                                <div class="date">1 Dec 2026</div>
-                            </div>
-                        </div>
-                        <div class="field rss">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
-                            </svg>
-                            <div class="infos">
-                                <div class="title">中國微短劇熱潮下的監管風暴：「霸道總裁」、穿越劇等常見套路遭整治</div>
-                                <div class="date">3 Dec 2026</div>
                             </div>
                         </div>
                     </section>
